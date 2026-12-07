@@ -28,6 +28,7 @@ Feel free to contribute.
 - [Gurufocus.com](https://www.gurufocus.com/) - In-depth stock research and following guru's picks
 - [Strike.market](https://strike.market/) - Alternative companies data for stock market trends research
 - [Everythingmoney.com](https://everythingmoney.com/) - Check stocks using their "8 pillars analysis" method
+- [UnHideA](https://unhidea.com/en/) - Structured global institutional equity research, sell-side broker briefs, and sourced target-price reasoning with a remote Wall Street Research MCP server
 
 ### News
 - [Seekingalpha.com](https://seekingalpha.com/) - Curated news from lot of different sources
