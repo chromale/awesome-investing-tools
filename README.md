@@ -11,6 +11,9 @@ Feel free to contribute.
 - [Ghostfolio](https://ghostfol.io) - Open source wealth management software to keep track of stocks, ETFs or cryptocurrencies and make solid, data-driven investment decisions.
 
 
+### Portfolio trackers
+- [Vestmin](https://vestmin.com/portfolio) - Portfolio tracker with total return, CAGR, volatility, dividends and a rebalancing target from a mean-variance optimizer. Free profile pages for tens of thousands of listed companies and a daily US market close summary.
+
 ### Stock screeners
 - [Simplywall.st](https://simplywall.st/) - For people loving charts and visual. Deep look into specific stocks
 - [TradingView.com](https://www.tradingview.com/screener/) - Advanced stock screening and research
