@@ -15,6 +15,7 @@ Feel free to contribute.
 - [Simplywall.st](https://simplywall.st/) - For people loving charts and visual. Deep look into specific stocks
 - [TradingView.com](https://www.tradingview.com/screener/) - Advanced stock screening and research
 - [Finviz.com](https://finviz.com/) - Fast and powerful stock screener, old & reliable UI
+- [TraderSight](https://www.tradersight.com/) - After-close stock screener for swing traders that uses completed daily data to build a shortlist for chart review.
 - [Finbox.io](https://finbox.io/) - For people loving charts and visual. Deep look into specific stocks
 
 ### Dividend oriented
