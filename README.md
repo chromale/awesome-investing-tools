@@ -28,6 +28,7 @@ Feel free to contribute.
 - [Gurufocus.com](https://www.gurufocus.com/) - In-depth stock research and following guru's picks
 - [Strike.market](https://strike.market/) - Alternative companies data for stock market trends research
 - [Everythingmoney.com](https://everythingmoney.com/) - Check stocks using their "8 pillars analysis" method
+- [aikstockdata.com](https://aikstockdata.com/) - Free Korean equities data (confirmed closes, DART disclosures, earnings) via remote MCP for AI assistants, no API key
 
 ### News
 - [Seekingalpha.com](https://seekingalpha.com/) - Curated news from lot of different sources
